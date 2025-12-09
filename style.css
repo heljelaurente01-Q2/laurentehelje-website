@@ -45,7 +45,7 @@ nav ul li a:hover {
 
 /* Hero section */
 .hero {
-    background-image: url('sample.jpg');
+    background-image: url('newsample.jpg');
     background-size: cover;
     background-position: center;
     height: 100vh;
